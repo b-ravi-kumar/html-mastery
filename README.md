@@ -1,6 +1,6 @@
 # HTML Mastery — Interactive Step-by-Step Course
 
-Live installable offline app: **https://naidurathod098-2629.github.io/html-mastery/**
+Live installable offline app: **https://b-ravi-kumar.github.io/html-mastery/**
 
 ## Install as an App
 - **Android (Chrome/Edge):** Open live link → tap `⋮` → **Install app**
